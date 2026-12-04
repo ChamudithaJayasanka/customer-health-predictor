@@ -1,0 +1,36 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging & build outputs
+build/
+dist/
+*.egg-info/
+
+# Jupyter & notebooks
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Generated large artifacts, logs & local outputs
+# Note: lightweight portfolio artifacts/churn_model.joblib (~6 KB) is tracked for Streamlit Cloud deployment
+artifacts/*.pkl
+reports/logs/*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

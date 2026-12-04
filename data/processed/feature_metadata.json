@@ -1,0 +1,39 @@
+{
+  "random_seed": 42,
+  "source_file": "synthetic_customers.csv",
+  "n_train": 3500,
+  "n_val": 750,
+  "n_test": 750,
+  "train_churn_rate": 0.1789,
+  "val_churn_rate": 0.1787,
+  "test_churn_rate": 0.1787,
+  "n_transformed_features": 22,
+  "transformed_features": [
+    "tenure_months",
+    "monthly_logins",
+    "active_days",
+    "feature_adoption",
+    "avg_session_minutes",
+    "support_tickets_30d",
+    "payment_failures_90d",
+    "days_since_last_login",
+    "monthly_revenue",
+    "usage_change_pct",
+    "logins_per_active_day",
+    "total_monthly_minutes",
+    "active_day_ratio",
+    "engagement_index",
+    "friction_score",
+    "log_monthly_revenue",
+    "log_days_since_last_login",
+    "is_dormant",
+    "is_declining_usage",
+    "plan_type_Enterprise",
+    "plan_type_Pro",
+    "plan_type_Starter"
+  ],
+  "excluded_columns": [
+    "customer_id",
+    "churn"
+  ]
+}
